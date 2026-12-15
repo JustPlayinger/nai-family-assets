@@ -1,0 +1,8 @@
+# Exclude third-party scraped reference screenshots & temporary files
+**/refs/
+*.blend1
+*.blend2
+*.tmp
+Thumbs.db
+.DS_Store
+__pycache__/
