@@ -6,17 +6,19 @@
 
 ---
 
-## ✨ 奶家军 8 大主力 · 2K 高定棚拍三视图（4:3）
+## ✨ 奶家军 10 大主力 · 2K 高定棚拍三视图（4:3）
 
 | 奶蛙（No.00 · 主角锚点） | 奶蛋（No.02） |
 | :---: | :---: |
 | ![奶蛙](characters-cinema/naiwa/pack/01_studio_turnaround.jpg) | ![奶蛋](characters-cinema/naidan/pack/01_studio_turnaround_2k.png) |
 | **奶鼠（No.03）** | **奶粉（No.04）** |
 | ![奶鼠](characters-cinema/naishu/pack/01_studio_turnaround_2k.png) | ![奶粉](characters-cinema/naifen/pack/01_studio_turnaround_2k.png) |
-| **奶狗（No.05 · 四足着地）** | **豆奶（No.08 · 端饭盆）** |
-| ![奶狗](characters-cinema/naigou/pack/01_studio_turnaround_2k.png) | ![豆奶](characters-cinema/dounai/pack/01_studio_turnaround_2k.png) |
-| **奶鸡（No.09 · 7瓣大扇尾）** | **奶猫（No.11 · 四足低蹲）** |
-| ![奶鸡](characters-cinema/naiji/pack/01_studio_turnaround_2k.png) | ![奶猫](characters-cinema/naimao/pack/01_studio_turnaround_2k.png) |
+| **奶狗（No.05 · 四足着地）** | **奶屎（No.07 · 四层螺旋）** |
+| ![奶狗](characters-cinema/naigou/pack/01_studio_turnaround_2k.png) | ![奶屎](characters-cinema/naishi/pack/01_studio_turnaround_2k.png) |
+| **豆奶（No.08 · 端饭盆）** | **奶鸡（No.09 · 7瓣大扇尾）** |
+| ![豆奶](characters-cinema/dounai/pack/01_studio_turnaround_2k.png) | ![奶鸡](characters-cinema/naiji/pack/01_studio_turnaround_2k.png) |
+| **西格玛奶蛙（No.10 · 肌肉猛男）** | **奶猫（No.11 · 四足低蹲）** |
+| ![西格玛奶蛙](characters-cinema/sigmanaiwa/pack/01_studio_turnaround_2k.png) | ![奶猫](characters-cinema/naimao/pack/01_studio_turnaround_2k.png) |
 
 ---
 
@@ -40,8 +42,10 @@ nai-family-assets/
 │   ├── naishu/pack/                 # No.03 奶鼠 2K 三视图
 │   ├── naifen/pack/                 # No.04 奶粉 2K 三视图
 │   ├── naigou/pack/                 # No.05 奶狗（四足着地）2K 三视图
+│   ├── naishi/pack/                 # No.07 奶屎（四层螺旋）2K 三视图
 │   ├── dounai/pack/                 # No.08 豆奶（豆包短发头+不锈钢饭盆）2K 三视图
 │   ├── naiji/pack/                  # No.09 奶鸡（红三瓣冠+7瓣大扇尾）2K 三视图
+│   ├── sigmanaiwa/pack/             # No.10 西格玛奶蛙（肌肉猛男）2K 三视图
 │   └── naimao/pack/                 # No.11 奶猫（四足低蹲）2K 三视图
 ├── characters-3d/
 │   └── naiwa/                       # Blender 4.5 参数化 3D 建模工程与透明贴纸
