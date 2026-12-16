@@ -36,10 +36,12 @@
 nai-family-assets/
 ├── characters-cinema/               # 电影级实拍风格视觉资产包（4:3 · 2K）
 │   ├── action_prompts.md            # 10 角色身高比例尺 + 分体型动作/运镜 Prompt 模板库
-│   ├── naiwa/                       # No.00 奶蛙（三视图 + 3张剧照 + Style Bible + 单视角拆图）
+│   ├── motion_and_background_prompts.md  # 参考视频动作复刻适配表 + 6大场景「交代背景」提示词库
+│   ├── naiwa/                       # No.00 奶蛙（三视图 + 3张剧照 + Style Bible + 单视角 + 动作复刻专用图）
 │   │   ├── style_bible.md           # 可复用英文 Prompt 风格锚点块
 │   │   ├── pack/                    # 4:3 三视图与电影剧照
-│   │   └── views/                   # 1024×1024 独立单视角图（left / front / back）
+│   │   ├── views/                   # 1024×1024 独立单视角图（left / front / back）
+│   │   └── motion-ready/            # 参考视频动作复刻专用安全留白图（front_4x3.png / front_9x16.png）
 │   ├── naidan/{pack,views}/         # No.02 奶蛋
 │   ├── naishu/{pack,views}/         # No.03 奶鼠
 │   ├── naifen/{pack,views}/         # No.04 奶粉
@@ -56,7 +58,8 @@ nai-family-assets/
 │       ├── scripts/build_naiwa.py   # 一键复现与参数化微调脚本
 │       └── renders/                 # Cycles 棚拍渲染图与 RGBA 透明底贴纸
 ├── scripts/
-│   └── split_turnarounds.py         # 三视图智能拆分为 1024×1024 单视角图脚本
+│   ├── split_turnarounds.py         # 三视图智能拆分为 1024×1024 单视角图脚本
+│   └── prep_motion_ready.py         # 生成 4:3 与 9:16 动作复刻安全留白主体图脚本
 ├── LICENSE                          # MIT License
 └── README.md
 ```
@@ -65,11 +68,11 @@ nai-family-assets/
 
 ## 🚀 快速使用
 
-### 1. 用于 AI 生图 / AI 生视频（做各种动作且不“分身”）
-- **单人动作生图 / 绑定主体**：优先使用各角色 `views/front.png`（及 `left.png`、`back.png` 辅助视角），避免直接喂三合一图导致画面里出现多个分身；
-- **动作、身高比例与防穿模规范**：直接参考 [`characters-cinema/action_prompts.md`](characters-cinema/action_prompts.md)（含 10 角色身高比例表 + 两足/四足/无四肢动作模板 + 5 秒图生视频运镜词）；
-- **统一材质锚点**：配合 [`characters-cinema/naiwa/style_bible.md`](characters-cinema/naiwa/style_bible.md) 的 Style Bible 提示词块。
-- **转真 3D 绑骨（Tripo 3D）**：直接把 `views/{front,left,back}.png` 喂入 Tripo 3D 多视图转 3D 即可生成高精 PBR `.glb`。
+### 1. 用于参考视频动作复刻 & AI 生图/生视频
+- **给定参考视频复刻动作（即梦动作模仿 / 可灵 `motion_control` / Wan Animate）**：直接使用各角色 `motion-ready/front_4x3.png`（横屏/4:3）或 `motion-ready/front_9x16.png`（竖屏抖音），并直接复制 [`characters-cinema/motion_and_background_prompts.md`](characters-cinema/motion_and_background_prompts.md) 中的 **「交代背景」提示词**；
+- **单人动作生图 / 绑定主体**：使用各角色 `views/front.png`（及 `left.png`、`back.png` 辅助视角），避免喂三合一图出现分身；
+- **动作、身高比例与防穿模规范**：参考 [`characters-cinema/action_prompts.md`](characters-cinema/action_prompts.md) 与 [`characters-cinema/naiwa/style_bible.md`](characters-cinema/naiwa/style_bible.md)；
+- **转真 3D 绑骨（Tripo 3D）**：直接把 `views/{front,left,back}.png` 喂入 Tripo 3D 多视图转 3D。
 
 ### 2. 用于 Blender / 3D 与剪辑贴纸
 - 直接在 Blender 4.5+ 打开 [`characters-3d/naiwa/naiwa.blend`](characters-3d/naiwa/naiwa.blend)，拖动时间轴可在 **耳机听歌 / 捂肚大笑 / 奔跑跨步 / 标准站姿** 之间切换；
